@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SSY Plus Plan</title>
+  <style>
+    body {
+      background: #0f0f1f;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background: #151530;
+      border: 2px solid #00ffe0;
+      border-radius: 20px;
+      box-shadow: 0 0 25px #00ffe0, 0 0 50px #0077ff inset;
+      padding: 25px;
+      max-width: 400px;
+      text-align: center;
+      color: white;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { box-shadow: 0 0 15px #00ffe0, 0 0 30px #0077ff inset; }
+      to   { box-shadow: 0 0 25px #ff00ff, 0 0 50px #ff0077 inset; }
+    }
+
+    .card h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #00ffe0;
+      text-shadow: 0 0 10px #00ffe0, 0 0 20px #0077ff;
+    }
+
+    .price {
+      font-size: 24px;
+      margin: 10px 0;
+      font-weight: bold;
+      color: #ff0077;
+      text-shadow: 0 0 8px #ff0077, 0 0 15px #ff00ff;
+    }
+
+    .benefits {
+      text-align: left;
+      margin: 20px 0;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .benefits li::before {
+      content: "✨ ";
+      color: #00ffe0;
+    }
+
+    .pay-btn {
+      background: linear-gradient(45deg, #00ffe0, #ff00ff);
+      border: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.3s;
+      box-shadow: 0 0 20px #00ffe0;
+    }
+
+    .pay-btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 30px #ff00ff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>SSY Plus 🚀</h2>
+    <p class="price">₹299 / Year</p>
+    <ul class="benefits">
+      <li>Advertise up to 10 products</li>
+      <li>Publish ads on our website</li>
+      <li>Advertisement banner with celebrity image</li>
+      <li>Use banner anywhere (your site, socials, etc.)</li>
+      <li>Ad-free experience</li>
+    </ul>
+    <button class="pay-btn" id="instamojoBtn">Pay Now</button>
+  </div>
+
+  <!-- Instamojo Checkout Script -->
+  <script src="https://js.instamojo.com/v1/checkout.js"></script>
+  <script>
+    document.getElementById("instamojoBtn").onclick = function() {
+      Instamojo.open("https://imjo.in/Dt8Cnu"); 
+    };
+  </script>
+
+</body>
+</html>
